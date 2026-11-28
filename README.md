@@ -1,6 +1,6 @@
-# Ironhide | Pathfinder 1e Character Sheet
+# L.U.N.A.R. Public
 
-Ironhide is a browser-based character sheet for **Pathfinder First Edition only**. Track character stats, skills, feats, spells, and equipment. Some rules and custom effects still need manual tracking.
+**L.U.N.A.R.** (Level Up, No Asking Required) is a browser-based character sheet for **Pathfinder First Edition only**. Track character stats, skills, feats, spells, and equipment. Some rules and custom effects still need manual tracking.
 
 ## Rules sources
 
@@ -26,15 +26,17 @@ No installer or internet connection is needed to open the extracted sheet. Exter
 
 1. Open the mobile link above in **Safari**.
 2. Tap **Share → Add to Home Screen**. If you see **Open as Web App**, turn it on, then tap **Add**.
-3. Tap the new **Ironhide** icon to open the app.
+3. Tap the new **L.U.N.A.R.** icon to open the app.
 
 ### Android: Install from Chrome
 
 1. Open the mobile link above in **Chrome**.
 2. Tap the **⋮** menu and choose **Install** or **Add to Home screen**, then follow the prompts.
-3. Tap the new **Ironhide** icon to open the app.
+3. Tap the new **L.U.N.A.R.** icon to open the app.
 
-The mobile version needs no account, ZIP, App Store, or Play Store. To set up offline play, open Ironhide from its new icon while online, then tap **Install on iPad or Android → Download for offline use**. After it says the files are ready, close and reopen it in Airplane Mode to check.
+If your existing Home Screen icon still says **Ironhide**, keep using it. Your save stays with the copy you used. The Windows ZIP still uses its original filename to keep existing download links working.
+
+The mobile version needs no account, ZIP, App Store, or Play Store. To set up offline play, open L.U.N.A.R. from its new icon while online, then tap **Install on iPad or Android → Download for offline use**. After it says the files are ready, close and reopen it in Airplane Mode to check.
 
 ### How saving works
 
