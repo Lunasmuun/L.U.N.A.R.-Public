@@ -36,6 +36,16 @@ No installer or internet connection is needed to open the extracted sheet. Exter
 
 The mobile version needs no account, ZIP, App Store, or Play Store. To set up offline play, open Ironhide from its new icon while online, then tap **Install on iPad or Android → Download for offline use**. After it says the files are ready, close and reopen it in Airplane Mode to check.
 
+### How saving works
+
+**Save** keeps your sheet in the browser on this device. Closing the tab or browser normally does not erase it. There is no account or cloud sync.
+
+- **Windows 10 or 11:** Reopen the same extracted **index.html** in the same browser and profile. Export a backup before moving the folder, opening a freshly extracted update, or switching browsers. A different file location may open a blank sheet.
+- **Android:** Reopen the same link in your regular Chrome profile, or use the same Home Screen icon if that is where you played. A regular tab can be closed after saving. Don’t use Incognito or clear the app’s site data.
+- **iPad:** Reopen the same Safari link or use the same Home Screen icon where you played. Don’t assume Safari and the Home Screen copy share saves. Export a backup before switching between them or removing the Home Screen app. Avoid Private Browsing.
+
+**Keep a backup:** Click **Export Character** to download a **.json** file. Keep it somewhere you can find later, like Downloads on Windows or Files on your phone or tablet. Export before changing devices, browsers, or profiles, and before clearing browser or site data. If you reopen to a blank sheet, don’t reset anything; try the original browser, file, or icon, or import your backup.
+
 ### Moving an existing character
 
 In your old copy, select **Export Character** and keep the JSON file. Open the new copy where you plan to play, select **Import Character**, and pick that file. Back up any character already open in the new copy before importing. Saves don’t sync between versions or devices.
