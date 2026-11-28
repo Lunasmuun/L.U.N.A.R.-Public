@@ -1,27 +1,41 @@
 # Ironhide | Pathfinder 1e Character Sheet
 
-Ironhide is a browser-based character sheet for **Pathfinder First Edition only**. Use it to track stats, skills, feats, spells, and equipment. Some rules and custom effects still need manual tracking.
+Ironhide is a browser-based character sheet for **Pathfinder First Edition only**. Track character stats, skills, feats, spells, and equipment. Some rules and custom effects still need manual tracking.
 
 ## Rules sources
 
 The rules and reference catalogs draw on [Archives of Nethys: Pathfinder 1e](https://aonprd.com/) and [Paizo’s Pathfinder Reference Document](https://legacy.aonprd.com/). The Windows ZIP includes the Open Game License and source notices.
 
-## Install
+## Pick your version
 
-### Windows 10 or 11
+| Device | What to open |
+| --- | --- |
+| **Windows 10 or 11** | [Download the Windows ZIP](https://github.com/Lunasmuun/Pathfinder-pub/raw/refs/heads/main/Ironhide-Windows-Playtest.zip) |
+| **iPad** | [Open the mobile app](https://ironhide-ipad-public.tealnylon128.chatgpt.site) in **Safari** |
+| **Android phone or tablet** | [Open the same mobile app](https://ironhide-ipad-public.tealnylon128.chatgpt.site) in **Chrome** |
 
-1. [Download the Windows ZIP](https://github.com/Lunasmuun/Pathfinder-pub/raw/refs/heads/main/Ironhide-Windows-Playtest.zip).
-2. Right-click the ZIP and choose **Extract All**. If you use 7-Zip or WinRAR, extract the whole ZIP to a folder.
-3. Open the extracted folder and double-click **index.html**. Keep the extracted files together. No installer is needed.
+### Windows: Download, unzip, open
 
-### iPad
+1. Download the ZIP above and find it in **Downloads**.
+2. Right-click it and choose **Extract All → Extract**. If you use 7-Zip, choose **7-Zip → Extract to…**; in WinRAR, open the ZIP and choose **Extract To**.
+3. Open the **extracted folder** and double-click **index.html** (it may show as just **index**). Don’t open it from inside the ZIP or move it away from the other files.
 
-1. Open [Ironhide for mobile](https://ironhide-ipad-public.tealnylon128.chatgpt.site) in **Safari**.
-2. Tap **Share → Add to Home Screen**. Turn on **Open as Web App** if shown, then tap **Add**.
+No installer or internet connection is needed to open the extracted sheet. External rule links still need internet.
 
-### Android
+### iPad: Add it to your Home Screen
 
-1. Open [Ironhide for mobile](https://ironhide-ipad-public.tealnylon128.chatgpt.site) in **Chrome**.
-2. Tap **⋮ → Install** or **Add to Home screen**, then follow the prompts.
+1. Open the mobile link above in **Safari**.
+2. Tap **Share → Add to Home Screen**. If you see **Open as Web App**, turn it on, then tap **Add**.
+3. Tap the new **Ironhide** icon to open the app.
 
-For offline mobile play, open the new Ironhide icon while online and tap **Install on iPad or Android → Download for offline use**. No account is required. To move a character between versions, use **Export Character** in the old copy and **Import Character** in the new one. Saves don’t sync automatically.
+### Android: Install from Chrome
+
+1. Open the mobile link above in **Chrome**.
+2. Tap the **⋮** menu and choose **Install** or **Add to Home screen**, then follow the prompts.
+3. Tap the new **Ironhide** icon to open the app.
+
+The mobile version needs no account, ZIP, App Store, or Play Store. To set up offline play, open Ironhide from its new icon while online, then tap **Install on iPad or Android → Download for offline use**. After it says the files are ready, close and reopen it in Airplane Mode to check.
+
+### Moving an existing character
+
+In your old copy, select **Export Character** and keep the JSON file. Open the new copy where you plan to play, select **Import Character**, and pick that file. Back up any character already open in the new copy before importing. Saves don’t sync between versions or devices.
