@@ -10,7 +10,7 @@ The rules and reference catalogs draw on [Archives of Nethys: Pathfinder 1e](htt
 
 | Device | What to open |
 | --- | --- |
-| **Windows 10 or 11** | [Download the Windows ZIP](https://github.com/Lunasmuun/Pathfinder-pub/raw/refs/heads/main/Ironhide-Windows-Playtest.zip) |
+| **Windows 10 or 11** | [Download LUNAR-Windows-Playtest.zip](https://github.com/Lunasmuun/L.U.N.A.R.-Public/raw/refs/heads/main/LUNAR-Windows-Playtest.zip) |
 | **iPad** | [Open the mobile app](https://ironhide-ipad-public.tealnylon128.chatgpt.site) in **Safari** |
 | **Android phone or tablet** | [Open the same mobile app](https://ironhide-ipad-public.tealnylon128.chatgpt.site) in **Chrome** |
 
@@ -34,7 +34,7 @@ No installer or internet connection is needed to open the extracted sheet. Exter
 2. Tap the **⋮** menu and choose **Install** or **Add to Home screen**, then follow the prompts.
 3. Tap the new **L.U.N.A.R.** icon to open the app.
 
-If your existing Home Screen icon still says **Ironhide**, keep using it. Your save stays with the copy you used. The Windows ZIP still uses its original filename to keep existing download links working.
+If your existing Home Screen icon still says **Ironhide**, keep using it. Your save stays with the copy you used. For Windows, the current ZIP is **LUNAR-Windows-Playtest.zip**. If you already play from an extracted copy, keep reopening its original **index.html** so the browser finds your save.
 
 The mobile version needs no account, ZIP, App Store, or Play Store. To set up offline play, open L.U.N.A.R. from its new icon while online, then tap **Install on iPad or Android → Download for offline use**. After it says the files are ready, close and reopen it in Airplane Mode to check.
 
